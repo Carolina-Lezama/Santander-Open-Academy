@@ -1,0 +1,44 @@
+La Clear Web o Clearnet se refiere a todas las páginas web cuyo acceso es público y su contenido está indexado por los principales buscadores. Su tamaño es relativamente pequeño. 
+
+La Deep Web recoge todos aquellos dominios que no son de acceso público. Estas son webs privadas que pertenecen a diferentes usuarios y a las cuales solo se puede acceder o bien con un enlace directo o bien con unas credenciales (usuario y contraseña). Por ejemplo, el área privada de una empresa, la zona de usuario de una tienda online o la web privada de una universidad tienen información que no está indexada en ningún buscador.
+
+Por último, el concepto Dark Web hace referencia a las diferentes darknets, que son redes que se superponen a la internet pública y requieren de software específico y configuraciones o autorización para acceder. Se suelen emplear para cometer actos ilegales como la venta de drogas, dinero o documentación falsa, armas, explosivos, mercenarios, información personal... 
+
+Además, no es muy complicado llegar a este contenido en unos pocos minutos, ya que tan solo se necesita un navegador especial. 
+
+## Cibercrimen organizado y actores
+
+- Los grupos criminales en la dark web son los principales responsables de delitos cibernéticos.
+- Se diferencia entre hackers éticos, que buscan mejorar la seguridad, y crackers, que atacan con malas intenciones
+
+## Cibercrimen como servicio (CaaS)
+El modelo CaaS aplica el concepto "as-a-service" al crimen, facilitando la operación de actividades ilícitas en línea.
+
+
+El grupo criminal ofrece a un cliente específico acceso a todo tipo de recursos digitales necesarios para cometer ciberdelitos, como programas informáticos maliciosos (malware), botnets, especialistas en hacking, bases de datos de información personal robada, pruebas de penetración de objetivos potenciales, investigaciones en fuentes abiertas y mucho más.
+
+# Modelo de ciberataque APT (Amenaza Persistente Avanzada)
+Representa un riesgo grave para las empresas.
+
+## Características del modelo APT
+
+- Se trata de ataques prolongados en el tiempo, con acciones pequeñas y continuas.
+- Su objetivo es proporcionar acceso prolongado no autorizado a un sistema.
+
+## Objetivos y consecuencias
+
+- Buscan robar datos masivamente o supervisar la actividad de una red.
+- Generalmente se dirigen a objetivos de alto valor como países o grandes organizaciones.
+
+## Importancia para empresas pequeñas y medianas
+
+- Aunque suelen asociarse con grandes objetivos, las empresas pequeñas también están en riesgo.
+- Los ciberdelincuentes usan empresas pequeñas como puerta de entrada para atacar a grandes organizaciones, debido a su menor protección.
+
+El modelo de ciberataque APT consta de una serie de fases que es importante que conozcas. 
+
+1. Se selecciona el objetivo y se recopila la información necesaria para que las siguientes fases se lleven a cabo satisfactoriamente. 
+2. Con toda esta información se puede diseñar el modelo de ataque. 
+3. Se accede al sistema objetivo para infectarlo.
+4. Una vez que se ha producido la intrusión e infección de la red, el malware debe asegurar su permanencia. 
+5. El cracker trata de obtener el control total del sistema de diferentes formas. 
