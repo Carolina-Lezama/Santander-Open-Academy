@@ -42,3 +42,13 @@ El modelo de ciberataque APT consta de una serie de fases que es importante que 
 3. Se accede al sistema objetivo para infectarlo.
 4. Una vez que se ha producido la intrusión e infección de la red, el malware debe asegurar su permanencia. 
 5. El cracker trata de obtener el control total del sistema de diferentes formas. 
+
+Egosurfing, egosearching, vanity searching: buscar nuestro nombre en algún buscador. 
+
+A través del egosurfing cualquiera puede saber toda la información que un motor de búsqueda determinado está indexando sobre ti y, por tanto, conseguir una información pública para todos y que resulta muy valiosa a los ciberdelincuentes para definir futuros ataques. Por ello, el egosurfing debería ser tomado como una herramienta para supervisar y proteger tu identidad digital. 
+
+## Business Email Compromise
+Los ataques llamados Business Email Compromise (BEC) son un tipo de estafa a través de la cual un ciberdelincuente consigue suplantar la identidad de otra persona vía email para conseguir que la víctima haga una transferencia económica a una cuenta que en realidad controla él. 
+
+## Pharming 
+Es la creación de una tienda online fraudulenta, mediante la cual los ciberdelincuentes pueden extraer datos de los usuarios o dinero. A día de hoy, existen muchas técnicas para robar datos y dinero de usuarios que compran online
