@@ -1,10 +1,10 @@
-La Clear Web o Clearnet se refiere a todas las páginas web cuyo acceso es público y su contenido está indexado por los principales buscadores. Su tamaño es relativamente pequeño. 
+La Clear Web o Clearnet se refiere a todas las páginas web cuyo acceso es público y su contenido está indexado por los principales buscadores. Su tamaño es relativamente pequeño.
 
 La Deep Web recoge todos aquellos dominios que no son de acceso público. Estas son webs privadas que pertenecen a diferentes usuarios y a las cuales solo se puede acceder o bien con un enlace directo o bien con unas credenciales (usuario y contraseña). Por ejemplo, el área privada de una empresa, la zona de usuario de una tienda online o la web privada de una universidad tienen información que no está indexada en ningún buscador.
 
-Por último, el concepto Dark Web hace referencia a las diferentes darknets, que son redes que se superponen a la internet pública y requieren de software específico y configuraciones o autorización para acceder. Se suelen emplear para cometer actos ilegales como la venta de drogas, dinero o documentación falsa, armas, explosivos, mercenarios, información personal... 
+Por último, el concepto Dark Web hace referencia a las diferentes darknets, que son redes que se superponen a la internet pública y requieren de software específico y configuraciones o autorización para acceder. Se suelen emplear para cometer actos ilegales como la venta de drogas, dinero o documentación falsa, armas, explosivos, mercenarios, información personal...
 
-Además, no es muy complicado llegar a este contenido en unos pocos minutos, ya que tan solo se necesita un navegador especial. 
+Además, no es muy complicado llegar a este contenido en unos pocos minutos, ya que tan solo se necesita un navegador especial.
 
 ## Cibercrimen organizado y actores
 
@@ -12,12 +12,13 @@ Además, no es muy complicado llegar a este contenido en unos pocos minutos, ya 
 - Se diferencia entre hackers éticos, que buscan mejorar la seguridad, y crackers, que atacan con malas intenciones
 
 ## Cibercrimen como servicio (CaaS)
-El modelo CaaS aplica el concepto "as-a-service" al crimen, facilitando la operación de actividades ilícitas en línea.
 
+El modelo CaaS aplica el concepto "as-a-service" al crimen, facilitando la operación de actividades ilícitas en línea.
 
 El grupo criminal ofrece a un cliente específico acceso a todo tipo de recursos digitales necesarios para cometer ciberdelitos, como programas informáticos maliciosos (malware), botnets, especialistas en hacking, bases de datos de información personal robada, pruebas de penetración de objetivos potenciales, investigaciones en fuentes abiertas y mucho más.
 
 # Modelo de ciberataque APT (Amenaza Persistente Avanzada)
+
 Representa un riesgo grave para las empresas.
 
 ## Características del modelo APT
@@ -35,20 +36,38 @@ Representa un riesgo grave para las empresas.
 - Aunque suelen asociarse con grandes objetivos, las empresas pequeñas también están en riesgo.
 - Los ciberdelincuentes usan empresas pequeñas como puerta de entrada para atacar a grandes organizaciones, debido a su menor protección.
 
-El modelo de ciberataque APT consta de una serie de fases que es importante que conozcas. 
+El modelo de ciberataque APT consta de una serie de fases que es importante que conozcas.
 
-1. Se selecciona el objetivo y se recopila la información necesaria para que las siguientes fases se lleven a cabo satisfactoriamente. 
-2. Con toda esta información se puede diseñar el modelo de ataque. 
+1. Se selecciona el objetivo y se recopila la información necesaria para que las siguientes fases se lleven a cabo satisfactoriamente.
+2. Con toda esta información se puede diseñar el modelo de ataque.
 3. Se accede al sistema objetivo para infectarlo.
-4. Una vez que se ha producido la intrusión e infección de la red, el malware debe asegurar su permanencia. 
-5. El cracker trata de obtener el control total del sistema de diferentes formas. 
+4. Una vez que se ha producido la intrusión e infección de la red, el malware debe asegurar su permanencia.
+5. El cracker trata de obtener el control total del sistema de diferentes formas.
 
-Egosurfing, egosearching, vanity searching: buscar nuestro nombre en algún buscador. 
+Egosurfing, egosearching, vanity searching: buscar nuestro nombre en algún buscador.
 
-A través del egosurfing cualquiera puede saber toda la información que un motor de búsqueda determinado está indexando sobre ti y, por tanto, conseguir una información pública para todos y que resulta muy valiosa a los ciberdelincuentes para definir futuros ataques. Por ello, el egosurfing debería ser tomado como una herramienta para supervisar y proteger tu identidad digital. 
+A través del egosurfing cualquiera puede saber toda la información que un motor de búsqueda determinado está indexando sobre ti y, por tanto, conseguir una información pública para todos y que resulta muy valiosa a los ciberdelincuentes para definir futuros ataques. Por ello, el egosurfing debería ser tomado como una herramienta para supervisar y proteger tu identidad digital.
 
 ## Business Email Compromise
-Los ataques llamados Business Email Compromise (BEC) son un tipo de estafa a través de la cual un ciberdelincuente consigue suplantar la identidad de otra persona vía email para conseguir que la víctima haga una transferencia económica a una cuenta que en realidad controla él. 
 
-## Pharming 
+Los ataques llamados Business Email Compromise (BEC) son un tipo de estafa a través de la cual un ciberdelincuente consigue suplantar la identidad de otra persona vía email para conseguir que la víctima haga una transferencia económica a una cuenta que en realidad controla él.
+
+## Pharming
+
 Es la creación de una tienda online fraudulenta, mediante la cual los ciberdelincuentes pueden extraer datos de los usuarios o dinero. A día de hoy, existen muchas técnicas para robar datos y dinero de usuarios que compran online
+
+# Farewall y proxy
+
+El firewall, o cortafuegos, puede filtrar y bloquear puertos y programas ​que intentan obtener acceso no autorizado a tu red.
+El firewall o cortafuegos es un sistema diseñado para prevenir el acceso no autorizado hacia o desde una red privada. Se puede implementar en forma de hardware, de software o en una combinación de ambos. Impide que usuarios no autorizados accedan a redes privadas, especialmente a intranets.
+
+
+​Mientras que el servidor proxy, ​básicamente oculta tu red interna de internet e impide que quede expuesta, ​redirigiendo las solicitudes web cuando sea necesario.
+el servidor proxy oculta tu red interna de internet e impide que quede expuesta, redirigiendo las solicitudes web cuando sea necesario. La función habitual de un servidor proxy es proteger y mejorar el acceso a una página web. Se trata de un equipo informático que hace de intermediario entre las conexiones de un cliente y un servidor de destino, creando una barrera y filtrando todos los paquetes entre ambos. 
+Controlando el acceso, los administradores del servidor proxy pueden permitir que ​ciertos usuarios tengan o no acceso a internet, ​a través de restricciones en su propio inicio de sesión o direcciones IP. ​Proporcionando al entorno una capa adicional de protección. ​Filtrando contenido. ​El proxy permite o no el acceso a ciertos sitios web
+
+
+Como ya sabes, firewall y proxy son dos componentes de la seguridad de la red. Hasta cierto punto son similares, ya que limitan o bloquean las conexiones hacia y desde tu red, pero lo logran de diferentes maneras.
+
+## Antivirus
+El antivirus es tu aliado por excelencia para navegar con seguridad y mantener tu equipo informático actualizado.
