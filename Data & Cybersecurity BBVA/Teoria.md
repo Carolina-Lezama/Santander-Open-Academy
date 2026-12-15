@@ -71,3 +71,14 @@ Como ya sabes, firewall y proxy son dos componentes de la seguridad de la red. H
 
 ## Antivirus
 El antivirus es tu aliado por excelencia para navegar con seguridad y mantener tu equipo informático actualizado.
+
+
+## Man in the Middle (MitM)
+
+la conexión wifi sería el primer frente a proteger. Asegura las conexiones, dentro y fuera de casa, ya que si un ciberdelincuente detecta alguna vulnerabilidad en tu red wifi doméstica, podría aprovecharlo para realizar un ataque Man in the Middle (MitM), que significa "hombre en el medio" y también se conoce como ataque de intermediario. 
+
+En el mundo online, se produce en redes wifi cuando el atacante se interpone entre una víctima y el router, interceptando los mensajes que intercambian y suplantando al menos a una de las partes. 
+
+## ¿Qué es una VPN?
+
+Una red VPN, o red privada virtual, es un tipo de conexión cifrada, ​con altos estándares de seguridad ​que puede unir, tanto a dos redes, como a un usuario individual con una red. ​Su principal función es bloquear la recopilación y el seguimiento de datos ​en línea. ​Es una gran herramienta, ​ya que permite que la información navege segura por la red.
