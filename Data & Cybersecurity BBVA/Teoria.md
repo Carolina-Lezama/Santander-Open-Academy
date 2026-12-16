@@ -82,3 +82,30 @@ En el mundo online, se produce en redes wifi cuando el atacante se interpone ent
 ## ¿Qué es una VPN?
 
 Una red VPN, o red privada virtual, es un tipo de conexión cifrada, ​con altos estándares de seguridad ​que puede unir, tanto a dos redes, como a un usuario individual con una red. ​Su principal función es bloquear la recopilación y el seguimiento de datos ​en línea. ​Es una gran herramienta, ​ya que permite que la información navege segura por la red.
+
+## Cuidado con los permisos
+- Contactos: La aplicación podría consultar la lista de contactos, editarla, añadir nuevos y también acceder a la lista de cuentas de servicios cuyo acceso tengamos activado a través del móvil.
+
+- Micrófono: Si permites el acceso de la aplicación al micrófono, te expones a que se graben conversaciones telefónicas y tu móvil podría, incluso, actuar de micrófono espía en algún momento.
+
+- Sensores corporales: Estos permisos van ligados al uso de wearables o dispositivos como las pulseras de actividad. La aplicación accedería a datos sobre tu salud que normalmente pertenecen a tu vida privada.
+
+- Ubicación: Si activas el acceso a tu ubicación permites que la aplicación sepa en todo momento dónde te encuentras, ya sea a través de GPS, de las antenas móviles o del wifi.
+
+- Cámara: Estás permitiendo a una aplicación ver tus fotos y vídeos y, tal vez, tomarlas por sí misma, con la intrusión en la intimidad que esto supone, sobre todo si cae en malas manos. Si vas a aceptar este permiso, comprueba con atención los términos y condiciones de los desarrolladores de la aplicación, asegúrate de comprender lo que implican y estar de acuerdo con ello.
+
+- Acceso a mensajes de texto: Que una aplicación tenga acceso a los SMS y a las llamadas le da permiso para poder contactar con teléfonos de pago o enviar virus a tus contactos haciéndose pasar por ti.
+
+- Acceso a los detalles del teléfono: Mediante este permiso autorizas a la aplicación a leer el estado del teléfono, saber el número, el estado de la red móvil, hacer llamadas, conocer el histórico de las mismas, añadir mensajes de voz, gestionar llamadas colgando o descolgando e, incluso, redireccionando a otro número. La aplicación también podría leer tus sitios web favoritos, el historial de internet y recuperar la lista de aplicaciones que se ejecutan.
+
+- Wifi: Este permiso es lógico si la aplicación se usa para comunicarse en línea o para obtener contenido descargable. Si no es así, podrías recibir una invasión de anuncios. Esto se debe a que, para enviarte anuncios, la red de publicidad tiene que traerlos de internet. Si la aplicación que usas está libre de publicidad, no tiene necesidad de comunicarse con el exterior y no tiene ningún contenido add-on, sospecha. 
+
+- Pagos dentro de las aplicaciones: Si se ha configurado la información de pago y, por ejemplo, se permite a un niño jugar en el dispositivo sin supervisión por parte de adultos o medidas de control parental, podría ser que la factura aumente rápidamente porque el menor realice compras. Asegúrate de establecer restricciones en tus dispositivos según el Sistema Operativo.
+
+- Almacenamiento/Memoria: Conceder acceso al almacenamiento, ya sea externo (como una tarjeta SD) o interno, autoriza a la aplicación a leer e, incluso, a almacenar archivos.
+
+- Calendario: Permite a la aplicación tanto leer como editar y crear nuevos eventos en el calendario.
+
+
+## ransomware
+Este es un tipo de malware o programa malicioso que infecta tus ​dispositivos robando y cifrando elementos como mensajes, archivos o programas. ​Lo pierdes todo hasta que me pagas el rescate que te pido.
