@@ -109,3 +109,8 @@ Una red VPN, o red privada virtual, es un tipo de conexión cifrada, ​con alto
 
 ## ransomware
 Este es un tipo de malware o programa malicioso que infecta tus ​dispositivos robando y cifrando elementos como mensajes, archivos o programas. ​Lo pierdes todo hasta que me pagas el rescate que te pido.
+
+# Cifrar informacion
+Como acabas de ver, cifrar tu información te permite protegerla por si alguien la encuentra por casualidad o con mala intención. Pero, ¿cómo se hace?
+
+Debes usar un algoritmo de cifrado adecuado y escoger claves difíciles de adivinar: cadenas de al menos ocho caracteres, que carezcan de significado, y que incluyan letras mayúsculas, minúsculas, números y símbolos del teclado. Debes cifrar toda la información sensible, tanto la que envías como la que almacenas en tus dispositivos.
